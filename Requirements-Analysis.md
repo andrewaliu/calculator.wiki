@@ -21,18 +21,19 @@ or MATLAB. (This is a niche market.)
 
 Bob wants to figure out what his monthly income and expenses are.
 
-### Assumptions ###
+### Assumptions
 - The user wants to perform only arithmetic (addition, subtraction, multiplication, and division)
 - The user understands scientific notation
+- The user understands the limitations of floating point arithmetic
 - The user will never work with numbers with an absolute value greater than 1e100
 - The user doesn't care if the calculator doesn't work on browsers other than the latest version of Chrome.
 - The user's monitor's resolution is at least 1280px x 1024 px
 
-### Requirements Description ###
+### Requirements Description
 
-#### Requirements ####
+#### Requirements
 
-##### Required Capabilities #####
+##### Required Capabilities
 
 1. The user can add two numbers
 1. The user can subtract two numbers
@@ -41,17 +42,17 @@ Bob wants to figure out what his monthly income and expenses are.
 1. The user can use the calculator on the latest version of Chrome on Windows 7
 1. The user can start a new calculation
 1. The user can chain operations
-1. When the user produces a result with an absolute value greater than 999,999,999,999, then an error is displayed
 
-##### Non-Functional Requirements #####
+##### Non-Functional Requirements
 
 1. The implementation is based on Dojo Toolkit
 1. The tests are written using QUnit
 1. The UI is visually pleasing
 
-##### Non-Requirements #####
+##### Non-Requirements
 
 1. The user can use the calculator on a browser other than the latest version of Chrome
 1. The user can use the calculator on an operating system other than Windows 7
 1. The user can perform operations beyond arithmetic
 1. The user can store a value in memory for later use
+1. The user can press the "equals" button repeatedly to repeat the previous operation
