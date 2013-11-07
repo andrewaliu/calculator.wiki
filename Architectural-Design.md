@@ -59,9 +59,7 @@ I considered using a search engine's API, e.g., DuckDuckGo's Instant Answer API,
 
 #### Third Party Dependencies ####
 
-The architecture uses the Dojo Toolkit and QUnit.
-
-#### Scalability and Performance ####
+The architecture uses the Dojo Toolkit, QUnit, and LESS.
 
 ### Alternate Architectural Designs Considered ###
 [Provide a list of alternate architectural designs considered and why they were rejected (e.g. cost/benefit analysis).]
