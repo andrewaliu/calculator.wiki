@@ -29,6 +29,8 @@ The intent to define the operators in a single module was to make it easy to:
 1. add or remove operations later on, and 
 2. test the Operator module separately from the rest of the calculator
 
+The Operator module is implemented to act like an enum of functions.
+
 #### Distribution ####
 
 #### Component/Module Design ####
