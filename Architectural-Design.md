@@ -1,7 +1,7 @@
 ### Architectural Design Description
 #### Architecture diagram
 ![Architecture diagram](https://dl.dropboxusercontent.com/u/1085829/calculator/architecture.png "Architecture diagram")
-
+#### Separation of concerns
 1. HTML is used to define the existence of DOM elements
 2. LESS is used to define the physical characteristics of DOM elements
 3. JavaScript and Dojo are used to attach event handlers to DOM elements
