@@ -1,6 +1,7 @@
 ### Architectural Design Description
 #### Architecture diagram
 ![Architecture diagram](https://dl.dropboxusercontent.com/u/1085829/calculator/architecture.png "Architecture diagram")
+#### Overview ####
 
 ### Separation of concerns
 1. HTML is used to define the existence of DOM elements
@@ -12,10 +13,11 @@ What's referred to as the display is shown below:
 
 ![Display](https://dl.dropboxusercontent.com/u/1085829/calculator/display.png "Display")
 
-#### Overview ####
+#### DisplayModel.js and DisplayView.js
+The intent to separate the view from the model was to make it easy to (1) add views later on, and (2) test the view and model separately. I would've liked to complete an MVC-like pattern by implementing a controller, and by applying the pattern to the rest of the calculator.
 
-The architectural design considerations include testability and extensibility. For example, developers should be able to
-easily add and test new operations, or add and test new views that use the same model.
+#### Operator.js
+The intent to define the operators in a single module was to make it easy to (1) add or remove operations later on, and (2) test the Operator module separately from the rest of the calculator.
 
 #### Distribution ####
 
