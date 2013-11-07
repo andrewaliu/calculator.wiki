@@ -43,7 +43,7 @@ The Operator module is implemented to act like an enum of functions.
 
 #### Data Structures ####
 
-I considered using a queue to store the operands and operators that make up an expression.
+I considered using a queue to store the operands and operators that make up an expression, but did not get a chance to investigate that option.
 
 #### Use of existing components and libraries ####
 
