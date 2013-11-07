@@ -2,7 +2,7 @@
 2. Use QUnit for unit tests
 3. Use a proprietary test framework based on Selenium WebDriver for integration tests
 
-Write unit tests for each module's exported functions.
+Write unit tests for each module's "public" functions.
 
 Write integration tests based on function design cases.
 
