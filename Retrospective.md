@@ -1,6 +1,14 @@
-retrospective
+### Plusses
 
-### Next steps
+### Deltas
+
+### Puzzles
+
+### Learned
+
+### Countermeasures
+
+### If I had more time
 - Testing
    - Code coverage
    - Integration tests without relying on mwjavaguitest
