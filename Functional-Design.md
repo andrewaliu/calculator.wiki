@@ -31,19 +31,16 @@ We will consider colors from top-rated palettes at [COLOURlovers](http://www.col
 - A distinct visual affordance should be shown for button mousedown.
 
 ##### Design Cases
-[Describe the proposed workflow(s) through your design solution.  The description should exercise your design, much like a demo.  The proposed workflow should address the requirements and remove pain points.
 
-Goals of the proposed workflow.
-* Communicate example usage
-* Validate the product design
-* Provide information to guide the documentation design
-* Provide information to guide the test strategy
-* Document whether or not any pain points still exist
-* Document which pain points are addressed in each design case
-
-'''Note:''' The task contained in the use cases should be illustrated in the proposed workflows.  The workflows would have the same goals as the use cases, but demonstrate the steps the user would take to accomplish those tasks.]
-
-[http://sharepoint/dev/ltc/standards/prism/Published%20Standards/MATLAB%20User%20Programming%20Competency%20Model.pdf PRISM User Types]:  [''Select one: Newcomer, Casual User, Power User, Developer'']
+1. When the user presses CLEAR, the displays "0"
+1. 1 + 4 = 5
+1. 5 - 9 = -4
+1. 2 * 7 = 14
+1. 3 / 2 = 1.5
+1. 3 / 2 + 8 * 5 - 6 = 41.5
+1. When the user presses "1" then "+/-", the calculator displays "-1". When the user presses "+/-" again, the calculator displays "1".
+1. When the user presses "3", ".", "9", the calculator displays "3.9"
+1. 3 / -2 = -1.5, then + 5 = 3.5, then * 7 = 24.5
 
 #### Functional Design Flags -- Caveats/Limitations
 ##### Out of Model Elements
