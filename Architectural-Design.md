@@ -1,4 +1,7 @@
 ### Architectural Design Description ###
+
+![Architecture diagram](https://dl.dropboxusercontent.com/u/1085829/calculator/architecture.png "Architecture diagram")
+
 [Provide a link to an existing MathWorks architectural design document if this project leverages a documented design.  Otherwise, this template is for designing new (or undocumented) architecture.  If this project enhances existing architecture, use the template to describe the delta.]
 
 [Describe the architecture details in the sections below.  In those sections  include or link to relevant architecture diagrams, examples include:
