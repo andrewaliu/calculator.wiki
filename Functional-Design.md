@@ -27,10 +27,8 @@ concluded that a layout "with 1-2-3 in the top row was the easiest for people to
 We will consider colors from top-rated palettes at [COLOURlovers](http://www.colourlovers.com/palettes/most-loved/all-time/meta).
 
 ##### Other design considerations
-- Distinct elements for operands and operators
-- Color themes
-- Robust to window resizing
-- Buttons should be highlighted upon mouseover
+- A distinct visual affordance should be shown for button mouseover.
+- A distinct visual affordance should be shown for button mousedown.
 
 ##### Design Cases
 [Describe the proposed workflow(s) through your design solution.  The description should exercise your design, much like a demo.  The proposed workflow should address the requirements and remove pain points.
