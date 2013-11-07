@@ -9,6 +9,7 @@ The product is a GUI shown in a web browser. No user-facing API is included.
 ##### GUI Design Description
 
 ###### Mockup
+Created using [mockingbird](https://gomockingbird.com/).
 ![Mockup](https://dl.dropboxusercontent.com/u/1085829/calculator/calculatorMockUp.png "Mockup")
 
 ###### Design considerations
