@@ -9,6 +9,6 @@
 ### Countermeasures
 
 ### If I had more time
-- Testing
-   - Code coverage
-   - Integration tests without relying on mwjavaguitest
+- Try using dojo.declare to define objects
+- Try using JSCover to collect code coverage information
+- Write integration tests without relying on a proprietary framework
