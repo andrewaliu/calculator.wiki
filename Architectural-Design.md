@@ -2,17 +2,9 @@
 #### Architecture diagram
 ![Architecture diagram](https://dl.dropboxusercontent.com/u/1085829/calculator/architecture.png "Architecture diagram")
 
-[Provide a link to an existing MathWorks architectural design document if this project leverages a documented design.  Otherwise, this template is for designing new (or undocumented) architecture.  If this project enhances existing architecture, use the template to describe the delta.]
-
-[Describe the architecture details in the sections below.  In those sections  include or link to relevant architecture diagrams, examples include:
-* Class diagrams
-* Object diagrams
-* Sequence diagrams
-* Flow charts
-* Call graphs
-* State charts
-* Doxygen
-* Other]
+1. HTML is used to define the existence of DOM elements
+2. LESS is used to define the physical characteristics of DOM elements
+3. JavaScript and Dojo are used to attach event handlers to DOM elements
 
 #### Overview ####
 
