@@ -11,12 +11,11 @@ The arrows represent dependencies.
 2. LESS is used to define the physical characteristics of DOM elements
 3. JavaScript and Dojo are used to attach event handlers to DOM elements
 
-##### Display
+##### DisplayModel.js and DisplayView.js
 What's referred to as the display is shown below:
 
 ![Display](https://dl.dropboxusercontent.com/u/1085829/calculator/display.png "Display")
 
-##### DisplayModel.js and DisplayView.js
 The intent to separate the view from the model was to make it easy to (1) add views later on, and (2) test the view and model separately. I would've liked to complete an MVC-like pattern by implementing a controller, and by applying the pattern to the rest of the calculator.
 
 ##### Operator.js
