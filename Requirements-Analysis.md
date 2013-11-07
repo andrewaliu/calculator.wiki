@@ -1,7 +1,6 @@
 ### Motivation ###
 
-The goal of this project is to demonstrate my ability to create a product using web technologies in a 
-limited time frame.
+From the customer's perspective, the goal of this project is to "create a calculator application in JavaScript/HTML. Minimal functionality is perfectly fine, but feel free to be as creative as you like." From my perspective, the goal is to demonstrate my ability to create a product using web technologies in a limited time frame.
 
 ### Use Case ###
 
