@@ -2,7 +2,7 @@
 
 The goal of this project is to "create a calculator application in JavaScript/HTML. Minimal functionality is perfectly fine, but feel free to be as creative as you like."
 
-High-level requirements:
+#### High-level requirements ####
 
 1. Use the Dojo toolkit
 2. Write the code as if you were coding for a commercial product (i.e. write clean, well-structured code).
