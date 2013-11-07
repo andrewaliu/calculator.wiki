@@ -23,6 +23,7 @@ Bob wants to figure out what his monthly income and expenses are.
 
 ### Assumptions
 - The user wants to perform only arithmetic (addition, subtraction, multiplication, and division)
+- The user can enter negative numbers and numbers with fractional parts
 - The user understands scientific notation
 - The user understands the limitations of floating point arithmetic
 - The user will never work with numbers with an absolute value greater than 1e100
