@@ -24,7 +24,7 @@ Bob wants to figure out what his monthly income and expenses are.
 ### Assumptions ###
 - The user wants to perform only arithmetic (addition, subtraction, multiplication, and division)
 - The user understands scientific notation
-- The user will never work with numbers with an absolute value greater than 999,999,999,999
+- The user will never work with numbers with an absolute value greater than 1e100
 - The user doesn't care if the calculator doesn't work on browsers other than the latest version of Chrome.
 - The user's monitor's resolution is at least 1280px x 1024 px
 
