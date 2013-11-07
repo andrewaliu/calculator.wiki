@@ -1,4 +1,6 @@
 ### Plusses
+- Fun
+- Learned a lot
 
 ### Deltas
 
