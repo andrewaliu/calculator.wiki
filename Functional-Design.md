@@ -48,7 +48,7 @@ We will consider colors from top-rated palettes at [COLOURlovers](http://www.col
 
 The following design cases are not supported.
 
-1. When the user presses "3", ".", the calculator should "3.", but instead it displays "3" without the trailing dot. This is because when the user enters ".", we do not update the number stored in the display model, because the value of the number has not changed. Then we use JavaScript's default type conversion to convert that number to a string. So, in this case, the string representation is still "3".
+1. When the user presses "3", ".", the calculator should display "3.", but instead it displays "3" without the trailing dot. This is because when the user enters ".", we do not update the number stored in the display model, because the value of the number has not changed. Then we use JavaScript's default type conversion to convert that number to a string. So, in this case, the string representation is still "3".
 
 * '''Error Conditions''' - Any specification for a feature that issues errors should provide details of those errors including the following:
 ** What conditions lead to the error
