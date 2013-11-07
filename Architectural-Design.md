@@ -34,7 +34,11 @@ The intent to define the operators in a single module was to make it easy to (1)
 
 #### Data Structures ####
 
+I considered using a queue to store the operands and operators that make up an expression.
+
 #### Use of existing components and libraries ####
+
+I considered using a search engine's API, e.g., DuckDuckGo's Instant Answer API, to perform the actual calculation to allow me to focus on the GUI design, but I decided against it because (1), and (2) it felt a bit like cheating.
 
 #### Implementation language(s) selected ####
 
