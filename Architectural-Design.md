@@ -6,6 +6,7 @@
 1. HTML is used to define the existence of DOM elements
 2. LESS is used to define the physical characteristics of DOM elements
 3. JavaScript and Dojo are used to attach event handlers to DOM elements
+
 ### Display
 What's referred to as the display is shown below:
 
