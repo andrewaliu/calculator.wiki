@@ -33,42 +33,19 @@ The Operator module is implemented to act like an enum of functions.
 
 #### Distribution ####
 
-#### Component/Module Design ####
-
-#### Interface Design ####
-
-#### Class Design ####
-
-#### Algorithms ####
+Dropbox, Apache?
 
 #### Data Structures ####
 
 I considered using a queue to store the operands and operators that make up an expression. This would allow the calculator to support operator precedence. I did not get a chance to investigate that option.
-
-#### Use of existing components and libraries ####
-
-I considered using a search engine's API, e.g., DuckDuckGo's Instant Answer API, to perform the actual calculation and return the result as a JSON object. Using a search engine's API would allow me to focus on the GUI design, but I decided against it because:
-
-1. when I tried it I encountered an Access-Control-Allow-Origin error because I was trying to access the search engine API from localhost, and 
-2. it felt a bit like cheating
-
-#### Implementation language(s) selected ####
-
-#### File and system organization ####
-
-### Architectural Design Special Considerations ###
-
-#### Testability ####
 
 #### Third Party Dependencies ####
 
 The code depends the Dojo Toolkit, QUnit, and LESS.
 
 ### Alternate Architectural Designs Considered ###
-[Provide a list of alternate architectural designs considered and why they were rejected (e.g. cost/benefit analysis).]
 
+I considered using a search engine's API, e.g., DuckDuckGo's Instant Answer API, to perform the actual calculation and return the result as a JSON object. Using a search engine's API would allow me to focus on the GUI design, but I decided against it because:
 
-* Search engine API DuckDuckGo
-
-## Open Issues ##
-* [List any notable risks, constraints, assumptions, etc.]
+1. when I tried it I encountered an Access-Control-Allow-Origin error because I was trying to access the search engine API from localhost, and 
+2. it felt a bit like cheating
