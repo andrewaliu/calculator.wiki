@@ -47,5 +47,8 @@ The architecture uses the Dojo Toolkit and QUnit.
 ### Alternate Architectural Designs Considered ###
 [Provide a list of alternate architectural designs considered and why they were rejected (e.g. cost/benefit analysis).]
 
+
+* Search engine API DuckDuckGo
+
 ## Open Issues ##
 * [List any notable risks, constraints, assumptions, etc.]
