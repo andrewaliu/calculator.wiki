@@ -12,6 +12,7 @@
 - Design informs implementation, and, especially for novices, prototyping informs design. What's the right balance between design and implementation to converge most effectively on a deliverable product?
 
 ### Learned
+- It is not as easy as I expected to customize the look of Dojo's dijit Button.
 
 ### Countermeasures
 
