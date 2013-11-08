@@ -2,8 +2,7 @@
 - Had fun and learned a lot
   - Got to dip my toes in design, implementation, and test
   - Got to try TDD
-  - Got to learn a bit about Dojo
-  - Got to use LESS
+  - Got to learn a bit about Dojo, LESS, and JSLint  
 
 ### Deltas
 - Jumped a bit too early into TDD before I thought enough about the architecture, which resulted in waste
@@ -17,6 +16,7 @@
 - It is not as easy as I expected to customize the look of Dojo's dijit Button.
 - Blanket.js does not play well with Dojo.
 - LESS is much easier to read and write than CSS.
+- JSLint is really strict.
 
 ### If I had more time
 - Use dojo.declare to define objects
@@ -25,3 +25,4 @@
 - Use a queue to store the operands and operators that make up an expression, allowing support for operator precedence
 - Unify the commit and deployment processes
 - Fix the [open issues](https://github.com/andrewaliu/calculator/issues)
+- Fix JSLint flags.
