@@ -62,7 +62,7 @@ Pressing equals a second time does not repeat the last operation.
 
 ##### Testability
 
-Each DOM element has a unique id what allows tests to identify them.
+Each DOM element has a unique id that allows tests to identify them.
 
 #### Known Edge Cases
 
