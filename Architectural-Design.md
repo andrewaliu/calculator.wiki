@@ -33,7 +33,7 @@ The Operator module is implemented to act like an enum of functions.
 
 #### Distribution ####
 
-Dropbox, Apache?
+The code will be copied into Dropbox's Public folder. Ideally, pushing changes to github would also push changes to end users. That would be something to look into.
 
 #### Data Structures ####
 
