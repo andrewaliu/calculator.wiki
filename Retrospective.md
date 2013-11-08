@@ -11,6 +11,8 @@
 ### Countermeasures
 
 ### If I had more time
-- Try using dojo.declare to define objects
-- Try using JSCover to collect code coverage information
-- Write integration tests without relying on a proprietary framework
+- Use dojo.declare to define objects
+- Apply an MVC-like pattern
+- Use JSCover to collect code coverage information
+- Use a queue to store the operands and operators that make up an expression, allowing support for operator precedence
+- Unify the commit and deployment processes
