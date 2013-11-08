@@ -43,7 +43,7 @@ I considered using a queue to store the operands and operators that make up an e
 
 - Dojo Toolkit, used to define and load modules, and attach event handlers to DOM elements
 - QUnit, used for unit tests
-  - qunit-assert-close, used to assert that two values are within a specified tolerance
+  - qunit-assert-close, used to assert that two are equal with a specified tolerance
 - LESS, used to simplify CSS development using variables and mixins
 
 ### Alternate Architectural Designs Considered ###
