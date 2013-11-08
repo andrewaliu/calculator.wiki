@@ -14,6 +14,7 @@
 ### Learned
 - It's important not to jump into implementation before the design is sufficiently mature, and, at the same time, it's important to prototype to understand what the technical issues are.
 - It is not as easy as I expected to customize the look of Dojo's dijit Button.
+- Blanket.js does not play well with Dojo.
 
 ### If I had more time
 - Use dojo.declare to define objects
