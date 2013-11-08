@@ -18,6 +18,7 @@
 - Blanket.js does not play well with Dojo.
 - LESS is much easier to read and write than CSS.
 - JSLint is really strict.
+- Using a nice-looking palette doesn't automatically make the GUI look good.
 
 ### If I had more time
 - Use dojo.declare to define objects
@@ -28,3 +29,4 @@
 - Fix the [open issues](https://github.com/andrewaliu/calculator/issues)
 - Fix JSLint flags
 - Test on different browsers and platforms
+- Consider using syn.js for GUI tests
