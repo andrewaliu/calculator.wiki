@@ -41,7 +41,10 @@ I considered using a queue to store the operands and operators that make up an e
 
 #### Third Party Dependencies ####
 
-The code depends the Dojo Toolkit, QUnit, and LESS.
+- Dojo Toolkit
+- QUnit
+  - qunit-assert-close: "This plugin for QUnit adds close and notClose assertion methods to test that a number is approximately equal (or not) to an expected number, within a given tolerance."
+- LESS
 
 ### Alternate Architectural Designs Considered ###
 
