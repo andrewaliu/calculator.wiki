@@ -1,7 +1,7 @@
 ### Plusses
 - Had fun and learned a lot
-  - Got to try TDD
   - Got to dip my toes in design, implementation, and test
+  - Got to try TDD
   - Got to learn a bit about Dojo
   - Got to use LESS
 
