@@ -29,7 +29,7 @@ The Operator module is implemented to act like an enum of functions.
 
 #### Distribution ####
 
-The code will be copied into Dropbox's Public folder.
+The code will be copied to my Dropbox's Public folder.
 
 #### Third Party Dependencies ####
 
