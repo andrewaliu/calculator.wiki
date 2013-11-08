@@ -41,10 +41,10 @@ I considered using a queue to store the operands and operators that make up an e
 
 #### Third Party Dependencies ####
 
-- Dojo Toolkit
-- QUnit
-  - qunit-assert-close: "This plugin for QUnit adds <code>close</code> and <code>notClose</code> assertion methods to test that a number is approximately equal (or not) to an expected number, within a given tolerance."
-- LESS "extends CSS with dynamic behavior such as variables, mixins, operations and functions."
+- Dojo Toolkit, used to define and load modules, and attach event handlers to DOM elements
+- QUnit, used for unit tests
+  - qunit-assert-close, used to assert that two values are within a specified tolerance
+- LESS, used to simplify CSS development using variables and mixins
 
 ### Alternate Architectural Designs Considered ###
 
