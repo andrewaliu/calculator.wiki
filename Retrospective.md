@@ -10,6 +10,7 @@
 
 ### Puzzles
 - Design informs implementation, and, especially for novices, prototyping informs design. What's the right balance between design and implementation to converge most effectively on a deliverable product?
+- What's the best practice regarding JavaScript architecture? Is an object-oriented approach using Dojo the recommended approach?
 
 ### Learned
 - It's important not to jump into implementation before the design is sufficiently mature, and, at the same time, it's important to prototype to understand what the technical issues are.
