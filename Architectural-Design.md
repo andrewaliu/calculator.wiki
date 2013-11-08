@@ -21,8 +21,6 @@ The intent to separate the view from the model was to make it easy to:
 1. add views later on, and
 2. test the view and model separately
 
-I would've liked to complete an MVC-like pattern by implementing a controller, and by applying the pattern to the rest of the calculator.
-
 ##### Operator.js
 The intent to define the operators in a single module was to make it easy to:
 
@@ -33,11 +31,7 @@ The Operator module is implemented to act like an enum of functions.
 
 #### Distribution ####
 
-The code will be copied into Dropbox's Public folder. Ideally, pushing changes to github would also push changes to end users. That would be something to look into.
-
-#### Data Structures ####
-
-I considered using a queue to store the operands and operators that make up an expression. This would allow the calculator to support operator precedence. I did not get a chance to investigate that option.
+The code will be copied into Dropbox's Public folder.
 
 #### Third Party Dependencies ####
 
