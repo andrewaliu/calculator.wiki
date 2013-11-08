@@ -42,8 +42,6 @@ We will consider colors from top-rated palettes at [COLOURlovers](http://www.col
 1. When the user presses "3", ".", "9", the calculator displays "3.9"
 1. 3 / -2 = -1.5, then + 5 = 3.5, then * 7 = 24.5
 
-#### Functional Design Flags -- Caveats/Limitations
-
 ##### Caveats/Limitations
 
 The following design cases are not supported.
@@ -54,12 +52,9 @@ When the user presses "3." or "3.0", the calculator should display "3." and "3.0
 
 One way to address this issue is to implement the display model using a string instead of a number. That way, when the user enters ".", we can append a dot to the display model and have the dot reflected in the display view.
 
-* '''Error Conditions''' - Any specification for a feature that issues errors should provide details of those errors including the following:
-** What conditions lead to the error
-** Proposed error message or text
-* '''Limitations'''
-** What behaviors the users can't do
-** Why they can't do it]
+###### Operator precedence
+
+When the user presses "3 + 2 * 7 =", the addition is performed before the multiplication, which violates operator precedence. One way to address this is to store the operands and operators in an array and write functions that extracts operators and operands in order of precedence out of that array.
 
 #### Testability
 
