@@ -54,7 +54,11 @@ One way to address this issue is to implement the display model using a string i
 
 ###### Operator precedence
 
-When the user presses "3 + 2 * 7 =", the addition is performed before the multiplication, which violates operator precedence. One way to address this is to store the operands and operators in an array and write functions that extracts operators and operands in order of precedence out of that array.
+When the user presses "3 + 2 * 7 =", the calculator will perform the addition before the multiplication, when instead the multiplication should be performed first. One way to address this is to store the operands and operators in an array and write functions that extracts operators and operands in order of precedence out of that array.
+
+###### Repeat last operation
+
+Pressing equals a second time does not repeat the last operation.
 
 #### Testability
 
