@@ -60,40 +60,10 @@ When the user presses "3 + 2 * 7 =", the calculator will perform the addition be
 
 Pressing equals a second time does not repeat the last operation.
 
-#### Testability
+##### Testability
 
-To help ensure the product is high-quality, I will do the following:
-
-1. Use JSLint to validate JavaScript code
-1. Use [ECMAScript 5's strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions_and_function_scope/Strict_mode) to turn silent errors into throw errors.
-1. Use the W3C Markup Validation Service to validate HTML code
-1. Strive to abide by the test-driven development process
-1. Strive for at least 90% line coverage from unit tests
-1. Use [Blanket.js](http://blanketjs.org/) to collect code coverage information
-1. Write model tests
-1. Write view tests
-
-##### GUI Testability
-
-If the final artifact involves creating a GUI, ensure that it is designed to be accessible and 'useable' by the automated test infrastructure. Review the GUI [http://inside-files/dev/tools/tia/teststandards/GuiTesting.shtml testing guidelines].
+Each DOM element has a unique id what allows tests to identify them.
 
 #### Known Edge Cases
-[Describe any situations where the user has a valid, although uncommon use case.
 
-For example:
-* Cancel Behavior
-* Ill-conditioned input
-* Singleton dimensions
-* NaN, Inf behavior
-* Missing data
-* Large scale data
-* Empty case]
-
-### Alternate Functional Designs Considered
-[Provide a list of alternate functional designs considered and why they were rejected.
-
-Reasons why you may have an alternate design include:
-* Changed requirements
-* Design review  feedback is incorporated
-* Cost/benefit analysis
-* Schedule constraints
+See [Open Issues](https://github.com/andrewaliu/calculator/issues).
