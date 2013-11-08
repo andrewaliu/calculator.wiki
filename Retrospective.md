@@ -16,3 +16,4 @@
 - Use JSCover to collect code coverage information
 - Use a queue to store the operands and operators that make up an expression, allowing support for operator precedence
 - Unify the commit and deployment processes
+- Fix the [open issues](https://github.com/andrewaliu/calculator/issues)
