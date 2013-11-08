@@ -32,7 +32,7 @@ We will consider colors from top-rated palettes at [COLOURlovers](http://www.col
 
 ##### Design Cases
 
-1. When the user presses CLEAR, the displays "0"
+1. When the user presses CLEAR, the calculator displays "0"
 1. 1 + 4 = 5
 1. 5 - 9 = -4
 1. 2 * 7 = 14
