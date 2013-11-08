@@ -12,8 +12,6 @@ The arrows represent dependencies.
 3. JavaScript and Dojo are used to attach event handlers to DOM elements
 
 ##### DisplayModel.js and DisplayView.js
-What's referred to as the display is shown below:
-
 ![Display](https://dl.dropboxusercontent.com/u/1085829/calculator/display.png "Display")
 
 The intent to separate the view from the model was to make it easy to:
