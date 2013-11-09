@@ -4,6 +4,8 @@
   - Got to try TDD
   - Got to learn a bit about Dojo, LESS, and JSLint
   - Got to use GitHub
+- 21 out of 21 unit tests pass: ![Unit test results](https://dl.dropboxusercontent.com/u/1085829/calculator/unitTestResults.png)
+- HTML and CSS pass W3C validation
 
 ### Deltas
 - Jumped a bit too early into TDD before I thought enough about the architecture, which resulted in waste
