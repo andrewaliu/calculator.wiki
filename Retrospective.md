@@ -21,7 +21,7 @@
 - LESS is much easier to read and write than CSS.
 - JSLint is really strict.
 - Color palettes that look good in one context can look bad in another context.
-- Git and GitHub are amazing tools.
+- GitHub are provides amazing services.
 
 ### If I had more time
 - Use dojo.declare to define objects
