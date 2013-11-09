@@ -16,16 +16,16 @@
 - Does using WebStorm obviate the use of W3C validators?
 
 ### Learned
-- Having unit tests helps me refactor, add features, and just try different things with less fear.
-- TDD is especially effective for bug fixes.
-- It can be scary to ship a product.
-- It's important not to jump into implementation before the design is sufficiently mature, and, at the same time, it's important to prototype to understand what the technical issues are.
-- It is not as easy as I expected to customize the look of Dojo's dijit Button.
-- Blanket.js does not play well with Dojo.
-- LESS is much easier to read and write than CSS.
-- JSLint is really strict.
-- Color palettes that look good in one context can look bad in another context.
-- GitHub are provides amazing services.
+- Having unit tests helps me refactor, add features, and just try different things with less fear
+- TDD is especially effective for bug fixes
+- It can be scary to ship a product
+- It's important not to jump into implementation before the design is sufficiently mature, and, at the same time, it's important to prototype to understand what the technical issues are
+- It is not as easy as I expected to customize the look of Dojo's dijit Button
+- Blanket.js does not play well with Dojo
+- LESS is much easier to read and write than CSS
+- JSLint is really strict
+- Color palettes that look good in one context can look bad in another context
+- GitHub provides amazing services
 
 ### If I had more time
 - Use dojo.declare to define objects
