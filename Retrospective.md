@@ -11,6 +11,7 @@
 ### Puzzles
 - Design informs implementation, and, especially for novices, prototyping informs design. What's the right balance between design and implementation to converge most effectively on a deliverable product?
 - What's the best practice regarding JavaScript architecture? Is an object-oriented approach using Dojo the recommended approach?
+- Does using WebStorm obviate the use of W3C validators?
 
 ### Learned
 - Having unit tests helps me refactor, add features, and just try different things with less fear.
