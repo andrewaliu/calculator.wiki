@@ -31,7 +31,7 @@
 - Use dojo.declare to define objects
 - Apply an MVC-like pattern
 - Use JSCover to collect code coverage information
-- Use a queue to store the operands and operators that make up an expression, allowing support for operator precedence
+- Use an array to store the operands and operators that make up an expression, allowing support for operator precedence
 - Unify the commit and deployment processes
 - Fix [open issues](https://github.com/andrewaliu/calculator/issues)
 - Fix JSLint flags
