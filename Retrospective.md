@@ -34,3 +34,4 @@
 - Test on different browsers and platforms
 - Consider using syn.js for GUI tests
 - Try GitHub Pages
+- Try using sinful.js to address floating point arithmetic issues
