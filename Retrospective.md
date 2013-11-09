@@ -18,7 +18,7 @@
 - Blanket.js does not play well with Dojo.
 - LESS is much easier to read and write than CSS.
 - JSLint is really strict.
-- Using a nice-looking palette doesn't automatically make the GUI look good.
+- Color palettes that look good in one context can look bad in another context.
 
 ### If I had more time
 - Use dojo.declare to define objects
