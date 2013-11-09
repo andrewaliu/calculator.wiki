@@ -43,3 +43,4 @@
 - Run tests on the deployed page rather than my sandbox
 - Try using a QUnit plugin to write parameterized tests
 - Enable and disable buttons at appropriate times in the user's workflow
+- Make the test page runnable from GitHub
