@@ -8,4 +8,4 @@ To help ensure the product is high-quality, I will do the following:
 1. Write API and GUI tests using QUnit
 1. Perform manual testing
 
-In order to simulate users clicking on buttons, the test runner .html file includes an iframe that contains the calculator .html file. The iframe is made invisible so it does not clutter the test report. The unit tests can then use Dojo to interact with the DOM elements in the calculator.
+In order to simulate users clicking on buttons, the test runner .html file includes an iframe that contains the calculator .html file. The iframe is made invisible so it does not clutter the test report. The unit tests can then use Dojo to access the DOM elements in the calculator and click on them.
