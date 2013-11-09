@@ -6,5 +6,6 @@ To help ensure the product is high-quality, I will do the following:
 1. use the W3C CSS Validation Service to validate LESS code
 1. Strive to abide by the test-driven development process
 1. Write API and GUI tests using QUnit
+1. Perform manual testing
 
 ### QUnit GUI Test Architecture
