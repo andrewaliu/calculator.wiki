@@ -12,7 +12,9 @@
 - What's the best practice regarding JavaScript architecture? Is an object-oriented approach using Dojo the recommended approach?
 
 ### Learned
-- Having unit tests helps me refactor, add features, and just try different things with less fear
+- Having unit tests helps me refactor, add features, and just try different things with less fear.
+- It's more straightforward to use TDD for bug fixes rather than new features.
+- It can be scary to ship a product.
 - It's important not to jump into implementation before the design is sufficiently mature, and, at the same time, it's important to prototype to understand what the technical issues are.
 - It is not as easy as I expected to customize the look of Dojo's dijit Button.
 - Blanket.js does not play well with Dojo.
