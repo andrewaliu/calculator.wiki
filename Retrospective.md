@@ -2,7 +2,8 @@
 - Had fun and learned a lot
   - Got to dip my toes in design, implementation, and test
   - Got to try TDD
-  - Got to learn a bit about Dojo, LESS, and JSLint  
+  - Got to learn a bit about Dojo, LESS, and JSLint
+  - Got to use GitHub
 
 ### Deltas
 - Jumped a bit too early into TDD before I thought enough about the architecture, which resulted in waste
