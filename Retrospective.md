@@ -40,3 +40,4 @@
 - Try using sinful.js to address floating point arithmetic issues
 - Run tests on the deployed page rather than my sandbox
 - Try using a QUnit plugin to write parameterized tests
+- Enable and disable buttons at appropriate times in the user's workflow
