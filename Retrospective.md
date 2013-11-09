@@ -7,7 +7,7 @@
 ### Deltas
 - Jumped a bit too early into TDD before I thought enough about the architecture, which resulted in waste
 - Calculator.js is pretty big, it could be more modularized
-- There are [open issues](https://github.com/andrewaliu/calculator/issues)
+- There are [open bugs](https://github.com/andrewaliu/calculator/issues?labels=bug&page=1&state=open)
 
 ### Puzzles
 - Design informs implementation, and, especially for novices, prototyping informs design. What's the right balance between design and implementation to converge most effectively on a deliverable product?
