@@ -13,7 +13,7 @@
 
 ### Learned
 - Having unit tests helps me refactor, add features, and just try different things with less fear.
-- It's more straightforward to use TDD for bug fixes rather than new features.
+- TDD is especially effective for bug fixes.
 - It can be scary to ship a product.
 - It's important not to jump into implementation before the design is sufficiently mature, and, at the same time, it's important to prototype to understand what the technical issues are.
 - It is not as easy as I expected to customize the look of Dojo's dijit Button.
