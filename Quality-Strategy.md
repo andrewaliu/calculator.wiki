@@ -6,6 +6,6 @@ To help ensure the product is high-quality, I will do the following:
 1. Use the W3C CSS Validation Service to validate LESS code
 1. Strive to abide by the test-driven development process
 1. Write API and GUI tests using QUnit
-1. Perform manual testing
+1. Bash on Windows, Linux, and Mac
 
 In order to simulate users clicking on buttons, the test runner .html file includes an iframe that contains the calculator .html file. The iframe is made invisible so it does not clutter the test report. The unit tests can then use Dojo to access the DOM elements in the calculator and click on them.
