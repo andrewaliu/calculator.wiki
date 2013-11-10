@@ -11,6 +11,7 @@
 - Jumped a bit too early into TDD before I thought enough about the architecture, which resulted in waste
 - Calculator.js is pretty big, it could be more modularized
 - There are [open bugs](https://github.com/andrewaliu/calculator/issues?labels=bug&page=1&state=open)
+- Changed the architecture late in the process to fix bugs
 
 ### Puzzles
 - Design informs implementation, and, especially for novices, prototyping informs design. What's the right balance between design and implementation to converge most effectively on a deliverable product?
@@ -30,17 +31,14 @@
 - GitHub provides amazing services
 
 ### If I had more time
-- Use dojo.declare to define objects
 - Apply an MVC-like pattern
 - Use JSCover to collect code coverage information
 - Use an array to store the operands and operators that make up an expression, allowing support for operator precedence
 - Unify the commit and deployment processes
-- Fix [open issues](https://github.com/andrewaliu/calculator/issues)
+- Address [open issues](https://github.com/andrewaliu/calculator/issues)
 - Fix JSLint flags
 - Test on different browsers and platforms
-- Consider using syn.js for GUI tests
 - Use polling in tests
-- Try using sinful.js to address floating point arithmetic issues
 - Run tests on the deployed page rather than my sandbox
 - Try using a QUnit plugin to write parameterized tests
 - Enable and disable buttons at appropriate times in the user's workflow
