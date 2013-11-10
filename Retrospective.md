@@ -8,7 +8,7 @@
 - HTML and CSS pass W3C validation
 
 ### Deltas
-- Jumped a bit too early into TDD before I thought enough about the architecture, which resulted in waste
+- Jumped too early into TDD before I thought enough about the architecture, which resulted in waste
 - Calculator.js is pretty big, it could be more modularized
 - There are [open bugs](https://github.com/andrewaliu/calculator/issues?labels=bug&page=1&state=open)
 - Changed the architecture late in the process to fix bugs
