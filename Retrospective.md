@@ -13,6 +13,7 @@
 - There are [open bugs](https://github.com/andrewaliu/calculator/issues?labels=bug&page=1&state=open)
 - Changed the architecture late in the process to fix bugs
 - If someone wants to add a new operator, they would need to change calculator.html, Calculator.js, CalculatorNumber.js, and Operator.js. It would be nice if there was just one or two places to modify to add an operator.
+- It would be difficult to add a new calculator view, because the code does not have a clear division between model and view.
 
 ### Puzzles
 - Design informs implementation, and, especially for novices, prototyping informs design. What's the right balance between design and implementation to converge most effectively on a deliverable product?
