@@ -19,7 +19,7 @@ The code will be copied to my Dropbox's Public folder.
 
 #### Third Party Dependencies
 
-- Dojo Toolkit, used to define and load modules, and attach event handlers to DOM elements
+- Dojo Toolkit, used to define and load modules, define classes, and attach event handlers to DOM elements
 - QUnit, used for unit tests
 - LESS, used to simplify CSS development using variables and mixins
 
