@@ -41,9 +41,13 @@ The intent to define the operators in a single module was to make it easy to:
 
 The Operator module is implemented to act like an enum of functions.
 
+##### Why I didn't go with this design
+
 #### Alternate Design #2
 
-I considered using a search engine's API, e.g., DuckDuckGo's Instant Answer API, to perform the actual calculation and return the result as a JSON object. Using a search engine's API would allow me to focus on the GUI design, but I decided against it because:
+I considered using a search engine's API, e.g., DuckDuckGo's Instant Answer API, to perform the actual calculation and return the result as a JSON object. Using a search engine's API would take care of issue like floating point arithmetic limitations, and it would allow me to focus on the GUI design.
 
-1. when I tried it I encountered an Access-Control-Allow-Origin error because I was trying to access the search engine API from localhost, and 
-2. it felt a bit like cheating
+#### Why I didn't go with this design
+
+1. When I tried using the search engine's API I encountered an Access-Control-Allow-Origin error because I was trying to access the search engine API from localhost. This wasn't an issue I wanted to deal with in this exercise. 
+2. It felt a bit like cheating to use a 3rd party API to perform the calculation. I wanted to see if I could implement the arithmetic myself.
