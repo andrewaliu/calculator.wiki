@@ -9,7 +9,7 @@ The arrows represent dependencies.
 - HTML is used to define the existence of DOM elements.
 - LESS is used to define the physical characteristics of DOM elements.
 - JavaScript and Dojo are used to manage module dependencies, define classes, and attach event handlers to DOM elements.
-- Calculator.js contains the event handlers, the calculator logic (except for the operators), and initialization code.
+- Calculator.js contains the event handlers, calculator logic and state (except for the operators), and initialization code.
 - CalculatorNumber.js is a class that represents the number objects used by Calculator.js. This class made it easy to add methods such as getPrecision(), and to store the number in a string.
 - The Operator enum is just meant to improve readability over using integers to track state.
 
