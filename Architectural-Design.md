@@ -16,7 +16,6 @@ The code will be copied to my Dropbox's Public folder.
 
 - Dojo Toolkit, used to define and load modules, and attach event handlers to DOM elements
 - QUnit, used for unit tests
-  - qunit-assert-close, used to assert that two are equal with a specified tolerance
 - LESS, used to simplify CSS development using variables and mixins
 
 ### Alternate Architectural Designs Considered
