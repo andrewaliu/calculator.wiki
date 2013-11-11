@@ -48,7 +48,7 @@ The following design cases are not supported.
 
 ###### Operator precedence
 
-When the user presses "3 + 2 * 7 =", the calculator will perform the addition before the multiplication, when instead the multiplication should be performed first. One way to address this is to store the operands and operators in an array and write functions that extracts operators and operands in order of precedence out of that array.
+When the user presses "3 + 2 * 7 =", the calculator will perform the addition before the multiplication and store an intermediate value, when instead, the multiplication should be performed first.
 
 ###### Repeat last operation
 
