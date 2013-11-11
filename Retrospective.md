@@ -49,3 +49,4 @@
 
 #### Process-related
 - Unify the commit and deployment processes
+- Set up a way to automatically run tests after saving code files
