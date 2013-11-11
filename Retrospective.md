@@ -11,7 +11,7 @@
 - Jumped too early into TDD before I thought enough about the architecture, which resulted in waste
 - Calculator.js is pretty big, it could be more modularized
 - There are [open bugs](https://github.com/andrewaliu/calculator/issues?labels=bug&page=1&state=open)
-- Changed the architecture late in the process to fix bugs
+- Changed the architecture late in the process to fix bugs — it would have been nice to discover this sooner
 - If someone wants to add a new operator, they would need to change calculator.html, Calculator.js, CalculatorNumber.js, and Operator.js. It would be nice if there was just one or two places to modify to add an operator.
 - It would be difficult to add a new calculator view, because the code does not have a clear division between model and view.
 
