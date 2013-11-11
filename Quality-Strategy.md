@@ -8,4 +8,4 @@ To help ensure the product is high-quality, I will do the following:
 1. Write API and GUI tests, starting with the functional design cases
 1. Bash on Windows, Linux, and Mac
 
-In order to simulate users clicking on buttons, the test runner .html file includes an iframe that contains the calculator .html file. The iframe is made invisible so it does not clutter the test report. The unit tests can then use Dojo to access the DOM elements in the calculator and click on them.
+In order to simulate users clicking on buttons, the test runner .html file includes an iframe that contains the calculator .html file. The iframe is made invisible so it does not clutter the test report. The iframe enables the unit tests to use Dojo to access the DOM elements in the calculator and click on them.
