@@ -1,8 +1,5 @@
 ### Architectural Design Description
 #### Architecture diagram
-![Architecture diagram](https://dl.dropboxusercontent.com/u/1085829/calculator/architecture.png "Architecture diagram")
-
-The arrows represent dependencies.
 
 #### Overview
 
@@ -10,6 +7,24 @@ The arrows represent dependencies.
 1. HTML is used to define the existence of DOM elements
 2. LESS is used to define the physical characteristics of DOM elements
 3. JavaScript and Dojo are used to attach event handlers to DOM elements
+
+#### Distribution
+
+The code will be copied to my Dropbox's Public folder.
+
+#### Third Party Dependencies
+
+- Dojo Toolkit, used to define and load modules, and attach event handlers to DOM elements
+- QUnit, used for unit tests
+  - qunit-assert-close, used to assert that two are equal with a specified tolerance
+- LESS, used to simplify CSS development using variables and mixins
+
+### Alternate Architectural Designs Considered
+
+#### Alternate Design #1
+![Architecture diagram](https://dl.dropboxusercontent.com/u/1085829/calculator/architecture.png "Architecture diagram")
+
+The arrows represent dependencies.
 
 ##### DisplayModel.js and DisplayView.js
 ![Display](https://dl.dropboxusercontent.com/u/1085829/calculator/display.png "Display")
@@ -27,18 +42,7 @@ The intent to define the operators in a single module was to make it easy to:
 
 The Operator module is implemented to act like an enum of functions.
 
-#### Distribution ####
-
-The code will be copied to my Dropbox's Public folder.
-
-#### Third Party Dependencies ####
-
-- Dojo Toolkit, used to define and load modules, and attach event handlers to DOM elements
-- QUnit, used for unit tests
-  - qunit-assert-close, used to assert that two are equal with a specified tolerance
-- LESS, used to simplify CSS development using variables and mixins
-
-### Alternate Architectural Designs Considered ###
+#### Alternate Design #2
 
 I considered using a search engine's API, e.g., DuckDuckGo's Instant Answer API, to perform the actual calculation and return the result as a JSON object. Using a search engine's API would allow me to focus on the GUI design, but I decided against it because:
 
