@@ -26,7 +26,7 @@ Bob wants to figure out what his monthly income and expenses are.
 - The user can enter negative numbers and numbers with fractional parts
 - The user understands scientific notation
 - The user will never work with numbers with an absolute value greater than 1e20
-- The user will never require a number to be more precise than 
+- The user will never require a number to be more precise than 1e-20
 - The user doesn't care if the calculator doesn't work on browsers other than the latest version of Chrome.
 - The user's monitor's resolution is at least 1280px x 1024 px
 
