@@ -41,18 +41,6 @@ I will consider colors from top-rated palettes at [COLOURlovers](http://www.colo
 1. When the user presses "3", ".", "9", the calculator displays "3.9"
 1. 3 / -2 = -1.5, then + 5 = 3.5, then * 7 = 24.5
 
-##### Caveats/Limitations
-
-The following design cases are not supported.
-
-###### Operator precedence
-
-When the user presses "3 + 2 * 7 =", the calculator will perform the addition before the multiplication and store an intermediate value, when instead, the multiplication should be performed first.
-
-###### Repeat last operation
-
-Pressing equals a second time does not repeat the last operation.
-
 ##### Testability
 
 Each DOM element has a unique id that allows tests to identify them.
