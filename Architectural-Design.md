@@ -43,7 +43,7 @@ The Operator module is implemented to act like an enum of functions.
 
 ##### Why I didn't go with this design
 
-I encountered [Issue #1](https://github.com/andrewaliu/calculator/issues/1) and [Issue #3](https://github.com/andrewaliu/calculator/issues/3), and to resolve them using this architecture would significantly increase its complexity.
+I encountered [Issue #1](https://github.com/andrewaliu/calculator/issues/1) and [Issue #3](https://github.com/andrewaliu/calculator/issues/3), and to resolve them using this architecture would significantly increase the code's complexity.
 
 #### Alternate Design #2
 
