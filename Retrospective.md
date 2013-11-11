@@ -38,6 +38,7 @@
 - Apply an MVC-like pattern
 - Address [open issues](https://github.com/andrewaliu/calculator/issues)
 - Resolve JSLint flags
+- Try a CSS grid system such as The Semantic Grid System
 
 #### Quality-related
 - Use JSCover to collect code coverage information
