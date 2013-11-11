@@ -4,9 +4,9 @@
 #### Overview
 
 ##### Separation of concerns
-1. HTML is used to define the existence of DOM elements
-2. LESS is used to define the physical characteristics of DOM elements
-3. JavaScript and Dojo are used to attach event handlers to DOM elements
+- HTML is used to define the existence of DOM elements
+- LESS is used to define the physical characteristics of DOM elements
+- JavaScript and Dojo are used to attach event handlers to DOM elements
 
 #### Distribution
 
@@ -51,5 +51,5 @@ I considered using a search engine's API, e.g., DuckDuckGo's Instant Answer API,
 
 ##### Why I didn't go with this design
 
-1. When I tried using the search engine's API I encountered an Access-Control-Allow-Origin error because I was trying to access the search engine API from localhost. This wasn't an issue I wanted to deal with in this exercise. 
-2. It felt a bit like cheating to use a 3rd party API to perform the calculation. I wanted to see if I could address floating point arithmetic's limitations myself.
+- When I tried using the search engine's API I encountered an Access-Control-Allow-Origin error because I was trying to access the search engine API from localhost. This wasn't an issue I wanted to deal with in this exercise. 
+- It felt a bit like cheating to use a 3rd party API to perform the calculation. I wanted to see if I could address floating point arithmetic's limitations myself.
