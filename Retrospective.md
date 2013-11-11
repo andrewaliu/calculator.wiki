@@ -38,8 +38,7 @@
 - Apply an MVC-like pattern
 - Unify the commit and deployment processes
 - Address [open issues](https://github.com/andrewaliu/calculator/issues)
-- Fix JSLint flags
-- Enable and disable buttons at appropriate times in the user's workflow
+- Resolve JSLint flags
 
 ### Test code-related
 - Use JSCover to collect code coverage information
