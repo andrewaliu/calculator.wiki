@@ -21,7 +21,7 @@
 - Does using WebStorm obviate the use of W3C validators?
 
 ### Learned
-- Having unit tests helps me refactor, add features, and just try different things with less fear
+- Having unit tests helped me refactor, add features, try different things, and change the entire architecture with less fear
 - TDD is especially effective for bug fixes
 - It can be scary to ship a product
 - It's important not to jump into implementation before the design is sufficiently mature, and, at the same time, it's important to prototype to understand what the technical issues are
