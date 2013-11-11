@@ -1,6 +1,8 @@
 ### Architectural Design Description
 #### Architecture diagram
+![Architecture diagram](https://dl.dropboxusercontent.com/u/1085829/calculator/architecture2.png "Architecture diagram")
 
+The arrows represent dependencies.
 #### Overview
 
 ##### Separation of concerns
@@ -21,7 +23,7 @@ The code will be copied to my Dropbox's Public folder.
 ### Alternate Architectural Designs Considered
 
 #### Alternate Design #1
-![Architecture diagram](https://dl.dropboxusercontent.com/u/1085829/calculator/architecture.png "Architecture diagram")
+![Architecture diagram](https://dl.dropboxusercontent.com/u/1085829/calculator/architecture1.png "Architecture diagram")
 
 The arrows represent dependencies.
 
