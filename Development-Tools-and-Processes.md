@@ -1,3 +1,4 @@
+1. Use GenMyModel to draw architecture diagrams
 1. Use JetBrains WebStorm to write tests and code
 1. Keep Chrome open to rerun unit tests frequently
 1. Use Git for version control
