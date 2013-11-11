@@ -43,11 +43,13 @@ The Operator module is implemented to act like an enum of functions.
 
 ##### Why I didn't go with this design
 
+I encountered [Issue #1](https://github.com/andrewaliu/calculator/issues/1) and [Issue #3](https://github.com/andrewaliu/calculator/issues/3), which were difficult to resolve using this architecture.
+
 #### Alternate Design #2
 
 I considered using a search engine's API, e.g., DuckDuckGo's Instant Answer API, to perform the actual calculation and return the result as a JSON object. Using a search engine's API would take care of issue like floating point arithmetic limitations, and it would allow me to focus on the GUI design.
 
-#### Why I didn't go with this design
+##### Why I didn't go with this design
 
 1. When I tried using the search engine's API I encountered an Access-Control-Allow-Origin error because I was trying to access the search engine API from localhost. This wasn't an issue I wanted to deal with in this exercise. 
 2. It felt a bit like cheating to use a 3rd party API to perform the calculation. I wanted to see if I could address floating point arithmetic's limitations myself.
