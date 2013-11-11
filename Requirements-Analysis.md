@@ -56,3 +56,4 @@ Bob wants to figure out what his monthly income and expenses are.
 1. The user can perform operations beyond arithmetic
 1. The user can store a value in memory for later use
 1. The user can press the "equals" button repeatedly to repeat the previous operation
+1. When the user enters an expression with more than two operands, operator precedence is applied
