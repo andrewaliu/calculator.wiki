@@ -33,15 +33,18 @@
 - GitHub provides amazing services
 
 ### If I had more time
+
+### Production code-related
 - Apply an MVC-like pattern
-- Use JSCover to collect code coverage information
-- Use an array to store the operands and operators that make up an expression, allowing support for operator precedence
 - Unify the commit and deployment processes
 - Address [open issues](https://github.com/andrewaliu/calculator/issues)
 - Fix JSLint flags
-- Test on different browsers and platforms
-- Use polling in tests
+- Enable and disable buttons at appropriate times in the user's workflow
+
+### Test code-related
+- Use JSCover to collect code coverage information
 - Run tests on the deployed page rather than my sandbox
 - Try using a QUnit plugin to write parameterized tests
-- Enable and disable buttons at appropriate times in the user's workflow
 - Make the test page runnable from GitHub
+- Test on different browsers and platforms
+- Use polling in tests
