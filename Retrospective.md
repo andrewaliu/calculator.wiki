@@ -24,7 +24,7 @@
 - Having unit tests helped me refactor, add features, try different things, and change the entire architecture with less fear
 - TDD is especially effective for bug fixes
 - It can be scary to ship a product
-- It's important not to jump into implementation before the design is sufficiently mature, and, at the same time, it's important to prototype to understand what the technical issues are
+- It's important to allocate some time for discovery work and not jump too early into requirements and implementation
 - It seems that Dojo's dijit Button is not meant to create custom-styled buttons
 - Blanket.js does not play well with Dojo
 - LESS is much easier to read and write than CSS
