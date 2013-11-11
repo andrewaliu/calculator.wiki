@@ -8,7 +8,10 @@ The arrows represent dependencies.
 ##### Separation of concerns
 - HTML is used to define the existence of DOM elements
 - LESS is used to define the physical characteristics of DOM elements
-- JavaScript and Dojo are used to attach event handlers to DOM elements
+- JavaScript and Dojo are used to manage module dependencies, define classes, and attach event handlers to DOM elements
+- Calculator.js contains the event handlers
+- CalculatorNumber.js is a class that represents the number objects used by Calculator.js
+- Operator is an enumeration of operators
 
 #### Distribution
 
