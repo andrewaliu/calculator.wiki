@@ -34,16 +34,18 @@
 
 ### If I had more time
 
-#### Production code-related
+#### Feature-related
 - Apply an MVC-like pattern
-- Unify the commit and deployment processes
 - Address [open issues](https://github.com/andrewaliu/calculator/issues)
 - Resolve JSLint flags
 
-#### Test code-related
+#### Quality-related
 - Use JSCover to collect code coverage information
 - Run tests on the deployed page rather than my sandbox
 - Try using a QUnit plugin to write parameterized tests
 - Make the test page runnable from GitHub
 - Test on different browsers and platforms
 - Use polling in tests
+
+#### Process-related
+- Unify the commit and deployment processes
