@@ -17,8 +17,8 @@ Created using [mockingbird](https://gomockingbird.com/).
 The intent is for users to interact with the calculator primarily from 
 left to right.
 
-Each set of buttons serves a different purpose. For example, the set of buttons related to entering operands is 
-distinct from the set of buttons related to entering an operator.
+Buttons are groups according to their purpose. For example, the set of buttons related to entering operands is 
+distinct from the set of buttons related to entering operators.
 
 The top row of digits buttons consists of 1-2-3 instead of 7-8-9 because
 [this article](http://abcnews.go.com/Technology/story?id=119296&page=1) says that a Bell Labs study
@@ -45,12 +45,6 @@ I will consider colors from top-rated palettes at [COLOURlovers](http://www.colo
 ##### Caveats/Limitations
 
 The following design cases are not supported.
-
-###### Decimal point display
-
-When the user presses "3." or "3.0", the calculator should display "3." and "3.0", respectively, but instead it displays "3" without the trailing dot. This is because the display model is implemented as a number, so when the user enters "." followed by any number of zeros, we do not update the number stored in the display model because the value of the number has not changed. Then we use JavaScript's default type conversion to convert that number to a string. So, in this case, the string representation is still "3". Then if the user enters a non-zero number, e.g., "5", then the calculator's display will suddenly change from "3" to "3.5".
-
-One way to address this issue is to implement the display model using a string instead of a number. That way, when the user enters ".", we can append a dot to the display model and have the dot reflected in the display view.
 
 ###### Operator precedence
 
