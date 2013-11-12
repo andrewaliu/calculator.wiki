@@ -16,7 +16,7 @@ The arrows represent dependencies.
 
 #### Distribution
 
-The code will be copied to my Dropbox's Public folder.
+The code is copied to my Dropbox's Public folder.
 
 #### Third Party Dependencies
 
