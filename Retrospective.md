@@ -8,16 +8,15 @@
 - HTML and CSS pass W3C validation
 
 ### Deltas
-- Jumped too early into TDD before I thought enough about the architecture, which resulted in waste
-- Calculator.js is pretty big, it could be more modularized
-- Changed the architecture late in the process to fix bugs — it would have been nice to discover this sooner.
+- Jumped too early into TDD before I thought enough about the architecture, which resulted in waste.
+- Calculator.js is pretty big, it could be more modularized.
+- Changed the architecture late in the process to address certain bugs — it would have been nice to discover this sooner.
 - If someone wants to add a new operator, they would need to change calculator.html, startCalculator.js, Calculator.js, NumberAsText.js, and Operator.js. It would be nice if there was just one or two places to modify to add an operator.
 - It would be complicated to add a new calculator view because the code does not have a clear division between model and view.
 
 ### Puzzles
 - Design informs implementation, and, especially for novices, prototyping informs design. What's the right balance between design and implementation to converge most effectively on a deliverable product?
 - What's the best practice regarding JavaScript architecture? Is an object-oriented approach using Dojo the recommended approach?
-- Does using WebStorm obviate the use of W3C validators?
 
 ### Learned
 - Having unit tests helped me refactor, add features, try different things, and change the entire architecture with less fear
