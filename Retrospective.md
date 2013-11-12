@@ -4,7 +4,7 @@
   - Got to try TDD
   - Got to learn a bit about Dojo, LESS, and JSLint
   - Got to use GitHub
-- 28 out of 28 unit tests pass: ![Unit test results](https://dl.dropboxusercontent.com/u/1085829/calculator/unitTestResults.png)
+- 40 out of 40 unit tests pass: [Unit test results](https://dl.dropboxusercontent.com/u/1085829/calculator/Unit%20test%20results.html)
 - HTML and CSS pass W3C validation
 
 ### Deltas
