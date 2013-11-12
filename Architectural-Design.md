@@ -1,6 +1,6 @@
 ### Architectural Design Description
 #### Architecture diagram
-![Architecture diagram](https://dl.dropboxusercontent.com/u/1085829/calculator/architecture2.png "Architecture diagram")
+![Architecture diagram](https://dl.dropboxusercontent.com/u/1085829/calculator/architecture3.png "Architecture diagram")
 
 The arrows represent dependencies.
 #### Overview
@@ -9,8 +9,9 @@ The arrows represent dependencies.
 - HTML is used to define the existence of DOM elements.
 - LESS is used to define the physical characteristics of DOM elements.
 - JavaScript and Dojo are used to manage module dependencies, define classes, and attach event handlers to DOM elements.
-- Calculator.js contains the event handlers, calculator state and logic (except for the operators), and initialization code.
-- CalculatorNumber.js is a class that represents the number objects used by Calculator.js. This class makes it easy to add methods such as getPrecision(), and to store the number in a string.
+- startCalculator.js creates a Calculator object and attaches DOM event handlers.
+- NumberAsText.js is a class that represents the number objects used by Calculator.js. This class makes it easy to add methods such as getPrecision(), and to manipulate the number as a string.
+- Display.js is how Calculator.js interacts with the DOM element that represents the calculator's display.
 - The Operator enum is just meant to improve readability over using integers to track state.
 
 #### Distribution
