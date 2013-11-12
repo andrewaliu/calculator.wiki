@@ -16,7 +16,7 @@ The arrows represent dependencies.
 
 #### Distribution
 
-The code is copied to my Dropbox's Public folder.
+To share the calculator with others, I will copy the code to my Dropbox's Public folder.
 
 #### Third Party Dependencies
 
